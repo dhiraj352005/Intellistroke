@@ -1,163 +1,247 @@
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving\&color=3A0CA3\&height=250\&section=header\&text=Dhiraj%20Raut\&fontSize=55\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35\&desc=Full%20Stack%20Developer%20%7C%20AI%2FML%20Enthusiast\&descAlignY=55\&descSize=20" width="100%"/>
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=7209B7\&center=true\&vCenter=true\&width=800\&lines=Information+Technology+Undergrad;Full-Stack+%2B+AI%2FML+Developer;SDE+Intern+%40+Zensar+Technologies;Open+to+Internships+%26+Collaboration" alt="Typing SVG" /></a>
-<br/>
-![Degree](#)
-![Location](#)
-<br/>
-![LinkedIn](https://linkedin.com/in/dhirajuraut)
-![Email](mailto:dhiraj352005@gmail.com)
-![GitHub](https://github.com/dhiraj352005)
-<br/>
-![Profile Views](https://github.com/dhiraj352005)
-![Followers](https://github.com/dhiraj352005?tab=followers)
-![Stars](https://github.com/dhiraj352005?tab=repositories)
-</div>
----
-🚀 About Me
-I'm an Information Technology undergraduate at Pimpri Chinchwad College of Engineering, Pune (Class of 2027), currently working as a Software Development Engineer Intern at Zensar Technologies, where I build full-stack cloud applications with React, TypeScript, and Node.js in an Agile/SDLC environment.
-I enjoy building things end-to-end — from RESTful backends and database schemas to responsive frontends — and I'm equally drawn to applying machine learning to real-world problems like healthcare risk prediction.
-🔭 Currently: SDE Intern at Zensar Technologies, working on full-stack cloud applications
-🎓 Studying: B.Tech in Information Technology (GPA: 8.3), PCCOE Pune
-💡 Interests: Full-stack development, System Design, Machine Learning, DevOps
-🌱 Open To: Internship opportunities, open-source collaboration, and interesting full-stack/ML projects
----
-🛠️ Tech Stack
-Languages
-![Languages](https://skillicons.dev/icons?i=java,py,js,cpp&perline=10)
-Web & Frameworks
-![Web](https://skillicons.dev/icons?i=react,nodejs,express,html,css,bootstrap&perline=10)
-Databases & Tooling
-![Tools](https://skillicons.dev/icons?i=mysql,mongodb,git,github,linux&perline=10)
----
-🧠 ML / Data Skills
-Domain	Proficiency	Technologies
-Deep Learning (CNN–LSTM)	Intermediate	TensorFlow, Keras
-Data Preprocessing & Feature Engineering	Intermediate	Pandas, NumPy, Scikit-learn
-Model Evaluation & Tuning	Intermediate	Hyperparameter tuning, comparative evaluation
-Web Services & REST APIs	Proficient	Node.js, Express.js, RESTful design
----
-💻 Featured Projects
-<details open>
-<summary><b>🏡 WanderLust — Full-Stack Vacation Rental Platform</b></summary>
-<br/>
-A scalable full-stack web application for property listing, booking, and user management, built with MVC architecture and RESTful APIs.
-	
-Stack	Node.js, Express.js, MongoDB, Passport.js, Cloudinary, Mapbox, Bootstrap
-Auth	Secure authentication & role-based authorization with Passport.js, protected routes, session management
-Data Layer	MongoDB + Mongoose ORM for schema design, validation, and CRUD operations
-Features	Property search & filtering, reviews, interactive geospatial discovery via Mapbox + GeoJSON
-Deployment	Deployed on Render with MongoDB Atlas and environment-based configuration
-Repository: `github.com/dhiraj352005/Wanderlust`
-</details>
-<details open>
-<summary><b>🧠 IntelliStroke — Stroke Risk Prediction System (CNN–LSTM)</b></summary>
-<br/>
-A hybrid CNN–LSTM deep learning model for stroke risk prediction, trained on structured healthcare datasets through a full ML pipeline.
-	
-Stack	Python, TensorFlow, Keras, Scikit-learn, NumPy, Pandas
-Pipeline	Data preprocessing, feature engineering, normalization, dataset balancing, training, evaluation
-Result	86% accuracy, 0.84 F1-score after iterative experimentation & hyperparameter tuning
-Process	Comparative model evaluation with documented experimental findings
-Repository: `github.com/dhiraj352005/Intellistroke`
-</details>
----
-💼 Experience
-Software Development Engineer Intern | Zensar Technologies
-June 2026 – Present · Pune, India
-Technology Consulting, Digital Engineering, and IT Services Company
-Engineered enterprise-grade full-stack cloud applications using React.js, TypeScript, Node.js, and RESTful APIs within a multi-tiered client-server architecture across full SDLC Agile sprint iterations.
-Spearheaded backend module development and web services integration, solving complex routing problems to streamline end-to-end feature delivery — boosting engineering efficiency by ~20%.
-Owned quality engineering workflows: unit testing, systematic debugging, and Git-based CI/CD code reviews, reducing production defects by ~30%.
-Optimized backend REST API latency and frontend responsiveness by ~15% through clean, well-tested code.
-`React.js` `TypeScript` `Node.js` `REST APIs` `Agile/SDLC` `CI/CD`
----
-🏆 Achievements
-<div align="center">
-Recognition	Details
-700+ DSA Problems Solved	Peak LeetCode rating of 1616
-HackerRank 5-Star	5-Star rating in Problem Solving & Java — top 5% globally
-Smart India Hackathon 2025	Engineered an AI-driven oceanographic data platform using CNNs and scalable automated backend pipelines
-Blue Bit Hackathon	Secured 4th Rank in a competitive collegiate full-stack hackathon at PCCOE Pune
-</div>
----
-📜 Certifications
-Coursera
-![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-0056D2?style=for-the-badge&logo=coursera&logoColor=white)
-![ML](https://img.shields.io/badge/Machine_Learning-0056D2?style=for-the-badge&logo=coursera&logoColor=white)
-HackerRank
-![Python](https://img.shields.io/badge/Python-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)
-![Java](https://img.shields.io/badge/Java-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)
-IBM
-![AI](https://img.shields.io/badge/Artificial_Intelligence-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
-Simplilearn
-![DevOps](https://img.shields.io/badge/DevOps-FF6600?style=for-the-badge&logo=simplilearn&logoColor=white)
-<!-- TODO: paste your actual "Verify" links from the resume behind each badge above -->
----
-💻 Coding Profiles
-![LeetCode](#)
-![HackerRank](#)
-<!-- TODO: replace the # links above with your actual LeetCode and HackerRank profile URLs -->
----
-📊 GitHub Analytics
-<div align="center">
-![GitHub Stats](https://github.com/dhiraj352005)
-![GitHub Streak](https://github.com/dhiraj352005)
-![Top Languages](https://github.com/dhiraj352005)
-</div>
----
-🏆 GitHub Trophies
-<div align="center">
-![GitHub Trophies](https://github.com/dhiraj352005)
-</div>
----
-📈 Contribution Activity
-<div align="center">
-![Contribution Graph](https://github.com/dhiraj352005)
-</div>
-<!-- TODO: the snake animation below requires a GitHub Actions workflow in your dhiraj352005/dhiraj352005 repo to generate the SVG — set that up if you want this to render -->
-<!--
-## 🐍 Contribution Snake
 
-<div align="center">
+# 🧠 IntelliStroke – AI-Powered Stroke Risk Prediction System
 
-\[!\[GitHub Contribution Snake](https://raw.githubusercontent.com/dhiraj352005/dhiraj352005/output/github-contribution-grid-snake-dark.svg)](https://github.com/dhiraj352005)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Generative AI](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-009688?style=for-the-badge)
 
-</div>
+## 📌 Project Overview
 
-\---
+**IntelliStroke** is an AI-powered stroke risk prediction system that combines Machine Learning, Deep Learning, Generative AI, and Explainable AI to estimate stroke risk using patient health data.
 
-## 🎯 Current Focus
+The system uses a hybrid **CNN–LSTM architecture**, achieving a reported **97% accuracy and 0.91 F1-score** through comparative model evaluation and hyperparameter tuning.
 
-```yaml
-Current\_Status:
-  Learning:
-    - "System Design \& Distributed Systems"
-    - "Cloud fundamentals \& DevOps practices"
-  Building:
-    - "Full-stack applications with React, Node.js \& MongoDB"
-  Exploring:
-    - "Applied Machine Learning for real-world problems"
-  Open\_To:
-    - "Internship opportunities"
-    - "Open-source contributions"
-    - "Collaborative full-stack / ML projects"
+It also integrates a **Retrieval-Augmented Generation (RAG)** based AI assistant that retrieves relevant medical knowledge using vector search and generates contextual explanations for model predictions.
+
+---
+
+## 🚀 Key Features
+
+- **Stroke Risk Prediction:** Hybrid CNN–LSTM model for stroke risk classification.
+- **End-to-End ML Pipeline:** Automated data preprocessing, feature engineering, normalization, dataset balancing, training, and evaluation.
+- **Model Optimization:** Comparative model evaluation and hyperparameter tuning.
+- **RAG-Based AI Assistant:** Retrieves relevant medical knowledge and generates contextual explanations using LLMs.
+- **Vector Search:** Retrieves semantically relevant medical information.
+- **Explainable AI (XAI):** Identifies important features contributing to model predictions.
+- **Human-Readable Insights:** Converts complex prediction results into understandable explanations.
+
+---
+
+## 📊 Model Performance
+
+| Evaluation Metric | Reported Result |
+|-------------------|-----------------|
+| Accuracy | 97% |
+| F1-Score | 0.91 |
+| Model | Hybrid CNN–LSTM |
+
+The model was optimized through comparative model evaluation, dataset balancing, feature engineering, and hyperparameter tuning.
+
+These results represent experimental project performance and do not establish clinical effectiveness.
+
+---
+
+## 🏗️ System Architecture
+
+```mermaid
+flowchart TD
+    A[Patient Health Data] --> B[Data Preprocessing]
+    B --> C[Feature Engineering]
+    C --> D[Normalization]
+    D --> E[Hybrid CNN-LSTM Model]
+    E --> F[Stroke Risk Prediction]
+    E --> G[Explainable AI]
+    F --> H[Prediction Context]
+    G --> H
+    H --> I[Vector Search]
+    J[Medical Knowledge Base] --> I
+    I --> K[Retrieved Medical Knowledge]
+    H --> L[Large Language Model]
+    K --> L
+    L --> M[Human-Readable Explanation]
 ```
 
-\---
+---
 
-## 📫 Connect
+## ⚙️ Machine Learning Pipeline
 
-[!\[Gmail](https://img.shields.io/badge/dhiraj352005%40gmail.com-3A0CA3?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:dhiraj352005@gmail.com)
-[!\[LinkedIn](https://img.shields.io/badge/dhirajuraut-4361EE?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/dhirajuraut)
-[!\[GitHub](https://img.shields.io/badge/dhiraj352005-140A26?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/dhiraj352005)
+The project follows an end-to-end machine learning workflow:
 
-\---
+1. Data Collection
+2. Data Cleaning
+3. Data Preprocessing
+4. Feature Engineering
+5. Feature Normalization
+6. Dataset Balancing
+7. Model Training
+8. Hyperparameter Tuning
+9. Model Evaluation
+10. Stroke Risk Prediction
+11. Explainable AI and RAG-Based Insights
 
-<div align="center">
+Dataset balancing and preprocessing should be performed without introducing data leakage into the evaluation dataset.
 
-*"Building things end-to-end, one commit at a time."*
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving\&color=3A0CA3\&height=120\&section=footer" width="100%"/>
+## 🧠 Hybrid CNN–LSTM Model
 
-</div>
+The prediction system combines two deep learning architectures:
+
+### Convolutional Neural Network (CNN)
+
+- Extracts important feature representations.
+- Learns patterns from the input data.
+- Generates features for further processing.
+
+### Long Short-Term Memory (LSTM)
+
+- Learns dependencies within the input representation.
+- Processes features extracted by the CNN.
+- Contributes to the final classification.
+
+The hybrid architecture combines the capabilities of both models for stroke risk prediction.
+
+---
+
+## 🤖 RAG-Based AI Assistant
+
+The system integrates Retrieval-Augmented Generation (RAG) to generate contextual explanations.
+
+### RAG Workflow
+
+1. Receive the model prediction and relevant context.
+2. Search the medical knowledge base using vector search.
+3. Retrieve relevant medical information.
+4. Provide the retrieved context to the LLM.
+5. Generate a human-readable explanation.
+
+```mermaid
+flowchart LR
+    A[Prediction Context] --> B[Vector Search]
+    C[Medical Knowledge Base] --> B
+    B --> D[Retrieved Context]
+    D --> E[LLM]
+    A --> E
+    E --> F[AI-Generated Explanation]
+```
+
+---
+
+## 🔍 Explainable AI (XAI)
+
+The explainability component helps users understand the factors influencing model predictions.
+
+- Identifies important input features.
+- Highlights factors contributing to predicted risk.
+- Improves model transparency.
+- Provides understandable prediction insights.
+
+Feature importance reflects model behavior and does not necessarily establish medical causation.
+
+---
+
+## 🛠️ Technology Stack
+
+| Category | Technologies |
+|----------|--------------|
+| Programming Language | Python |
+| Deep Learning | TensorFlow, Keras |
+| Machine Learning | Scikit-learn |
+| Data Processing | NumPy, Pandas |
+| Model Architecture | CNN, LSTM |
+| Generative AI | Large Language Models |
+| Retrieval System | RAG, Vector Search |
+| Model Interpretability | Explainable AI |
+
+---
+
+## 💻 Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/IntelliStroke.git
+cd IntelliStroke
+```
+
+### 2. Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+### 3. Activate the virtual environment
+
+Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+Linux / macOS:
+
+```bash
+source venv/bin/activate
+```
+
+### 4. Install core dependencies
+
+```bash
+pip install tensorflow keras scikit-learn numpy pandas
+```
+
+If a requirements.txt file is available:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Configure the project
+
+- Configure the dataset location.
+- Install the required RAG and vector-search dependencies.
+- Configure LLM API credentials, if required.
+- Execute the model training or prediction scripts.
+
+Do not commit API keys or identifiable patient data to GitHub.
+
+---
+
+## 🎯 Project Objectives
+
+- Explore AI-based stroke risk prediction.
+- Improve model performance using hybrid deep learning.
+- Build an end-to-end machine learning pipeline.
+- Integrate Generative AI with predictive machine learning.
+- Improve prediction interpretability using Explainable AI.
+- Generate contextual explanations using medical knowledge retrieval.
+
+---
+
+## 🔮 Future Enhancements
+
+- Interactive web-based dashboard.
+- Cloud deployment and REST API integration.
+- Integration with additional medical datasets.
+- Independent model validation.
+- Advanced explainability techniques.
+- Medical source citations in RAG-generated responses.
+- Model monitoring and performance tracking.
+- Improved data privacy and security.
+
+---
+
+## ⚠️ Disclaimer
+
+IntelliStroke is developed for educational and research purposes only. It is not a clinically validated medical device and should not be used as a substitute for professional medical advice, diagnosis, or treatment.
+
+---
+
+## ⭐ Support
+
+If you find this project interesting, consider giving it a star on GitHub.
+
+**IntelliStroke — Machine Learning × Deep Learning × Generative AI × Explainable AI**
